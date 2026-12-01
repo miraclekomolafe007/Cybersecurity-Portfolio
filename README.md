@@ -22,3 +22,5 @@ Short write-ups from my cybersecurity practice exercises: risk and compliance do
 ## More of my work
 
 For infrastructure and networking labs with code and packet captures, see my [Azure Virtual WAN lab](https://github.com/miraclekomolafe007/vwan-p2s-entra-group-pools) and [Azure private batch release lab](https://github.com/miraclekomolafe007/azure-private-batch-release-lab), or read the write-ups on [Medium](https://medium.com/@miraclekomolafe007).
+
+For a hands-on security project, see my write-up on a [cloud honeypot with Microsoft Sentinel](https://medium.com/@miraclekomolafe007/cloud-honeypot-tracking-live-global-cyber-attacks-with-microsoft-sentinel-0182aa472d24), which collects real attack attempts against an exposed Azure VM and maps them.
