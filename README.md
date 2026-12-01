@@ -6,7 +6,7 @@ Short write-ups from my cybersecurity practice exercises: risk and compliance do
 
 | Document | What it is |
 |---|---|
-| [Controls Assessment](Controls%20Assessment.pdf) | Reviews the assets an IT department manages and assesses which security controls are in place or missing. |
+| [Controls Assessment](Controls%20Assessment.pdf) | Reviews the assets an IT department manages and lists which administrative and technical controls need to be implemented, with the type and priority of each. |
 | [Compliance Checklist](Compliance%20Checklist.pdf) | Checks which regulations apply to the organization (for example FERC-NERC and GDPR) and what each requires. |
 | [Stakeholder Memorandum](Stakeholder%20Memorandum.pdf) | An internal IT audit memo for the fictional company Botium Toys: scope, goals, critical findings and recommendations (August 2023). |
 | [Vulnerability assessment report](Vulnerability%20assessment%20report.pdf) | Assesses a database server's access controls, guided by NIST SP 800-30 Rev. 1 (September 2023). |
